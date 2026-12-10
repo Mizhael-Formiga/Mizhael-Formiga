@@ -1,3 +1,2 @@
-- 🌱 Oi, me chamo Mizhael e atualmente sou estudante de python interessado na área de automações e bots
-
-Vou estar colocando alguns dos meus projetos que estarei desenvolvendo ao longo dos meus estudos.
+- 🌱 Oi, me chamo Mizhael e atualmente sou estudante de história, aqui eu brinco com programação auxiliada por IA.
+Vou estar colocando alguns dos meus projetos que estarei desenvolvendo.
